@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ChagneLog/16122026.md",
+                "file": "Note/Active Directory/Organizational Unit (OU).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "16122026"
+              "title": "Organizational Unit (OU)"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b15f39a7dc951d1a",
@@ -190,10 +191,16 @@
   },
   "active": "734019df4e0295dc",
   "lastOpenFiles": [
+    "Pasted image 20261222214620.png",
+    "Note/Active Directory/Định nghĩa về Forest.md",
+    "Note/Active Directory/Organizational Unit (OU).md",
+    "Pasted image 20261222204520.png",
+    "Note/Active Directory/AD DS.md",
+    "ChagneLog/16122026.md",
+    "Note/Active Directory",
     "Pasted image 20261218212153.png",
     "Assets/Pasted image 20261218211520.png",
     "PLAN.md",
-    "ChagneLog/16122026.md",
     "ChagneLog",
     "Note/NAT ( Network Address Translation ).md",
     "Pasted image 20261215085809.png",
